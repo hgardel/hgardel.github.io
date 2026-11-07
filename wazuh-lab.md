@@ -59,7 +59,7 @@ Com os agentes rodando, o painel Overview consolidou, em 24h: 92 alertas de seve
 
 ## Detecção: falhas de logon no Windows (T1110)
 
-Simulei tentativas de logon inválidas no endpoint Windows, com a auditoria de logon habilitada. Foram 12 tentativas manuais (uma bem-sucedida) e 10 eventos 4625 registrados.
+Simulei tentativas de logon inválidas no endpoint Windows, com a auditoria de logon habilitada. Foram 13 tentativas manuais (12 com senha incorreta e 1 correta depois) e 10 eventos 4625 registrados.
 
 | Item | Valor |
 |---|---|
