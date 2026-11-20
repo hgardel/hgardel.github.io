@@ -13,7 +13,7 @@ Construí um laboratório de SOC com Wazuh e um analisador de logs em Python. At
 ## Projetos
 
 ### [Wazuh SOC Lab](wazuh-lab.html)
-Laboratório de monitoramento de segurança com Wazuh: detecção de tentativa de autenticação SSH suspeita (regra 5710), configuration assessment com CIS Benchmark, mapeamento MITRE ATT&CK e consultas DQL.
+Laboratório de monitoramento de segurança com Wazuh e Sysmon: detecção de autenticação SSH suspeita (regra 5710), força bruta no Windows (T1110), PowerShell com comando codificado (regra 92057, T1059.001), configuration assessment com CIS Benchmark, mapeamento MITRE ATT&CK e consultas DQL.
 
 ### [CyberGuard](https://github.com/hgardel/cyberguard)
 Analisador de log de segurança em Python, projeto final do CS50P de Harvard. Parsing de log de autenticação, detecção de força bruta, classificação de severidade e geração de relatório. Testado com pytest.
@@ -30,6 +30,7 @@ Análise de logs · SIEM · Wazuh · MITRE ATT&CK · Detecção de intrusão (ID
 - CS50P (Harvard University)
 - Google Cybersecurity Professional Certificate
 - Cisco Introduction to Cybersecurity
+- Cisco Junior Cybersecurity Analyst Career Path
 
 ## Contato
 
