@@ -8,7 +8,7 @@ Laboratório local de monitoramento de segurança com Wazuh, Sysmon e VirtualBox
 - Endpoint Windows 11 com agente Wazuh e Sysmon
 - Rede host-only isolada, sem exposição à internet
 
-## Detecção: tentativa de autenticação SSH inválida
+## Detecção: tentativa de autenticação SSH inválida (teste inicial, Fase 1)
 
 Simulei uma tentativa de login SSH usando um usuário inexistente no endpoint, repetida 4 vezes numa janela de cerca de 20 segundos.
 
