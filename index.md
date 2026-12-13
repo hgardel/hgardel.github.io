@@ -29,7 +29,6 @@ Análise de logs · SIEM · Wazuh · MITRE ATT&CK · Wazuh (HIDS) · Segurança 
 
 - CS50P (Harvard University)
 - Google Cybersecurity Professional Certificate
-- Cisco Introduction to Cybersecurity
 - Cisco Junior Cybersecurity Analyst Career Path
 
 ## Contato
