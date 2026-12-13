@@ -23,7 +23,7 @@ Bot em Python que monitora vagas de cybersecurity no LinkedIn e InfoJobs, com pr
 
 ## Skills
 
-Análise de logs · SIEM · Wazuh · MITRE ATT&CK · Detecção de intrusão (IDS) · Segurança da informação · CyberArk PAM · Red Hat Linux · Linux · Python · Expressões regulares · Testes de unidade · GitHub Actions · Gestão de Chamados · Suporte técnico · Redes de computadores
+Análise de logs · SIEM · Wazuh · MITRE ATT&CK · Wazuh (HIDS) · Segurança da informação · CyberArk PAM · Red Hat Linux · Python · Expressões regulares · Testes de unidade · GitHub Actions · Gestão de Chamados · Suporte técnico · Redes de computadores · Sysmon · Triagem de alertas · Windows
 
 ## Certificações
 
