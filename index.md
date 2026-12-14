@@ -6,7 +6,7 @@ image: /img/wazuh-alerta-5710.png
 
 # Huendell Gardel de Barros
 
-Segurança da Informação | SOC N1 / Blue Team
+Segurança da Informação · SOC N1 / Blue Team
 
 Construí um laboratório de SOC com Wazuh e um analisador de logs em Python. Atuo em operações de TI com CyberArk PAM e Red Hat Linux, em transição para SOC N1 / Blue Team. Foco em monitoramento, análise de logs e detecção, com caminho planejado para DFIR / Perícia Digital.
 
